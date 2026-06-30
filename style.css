@@ -1,0 +1,12 @@
+.password {
+    width: 200px;
+}
+.error {
+    font-size: 12px;
+    left: 17px;
+    top: 0px;
+    padding: 0 3px;
+    background: #fff;
+    position: absolute;
+    color: red;
+}
